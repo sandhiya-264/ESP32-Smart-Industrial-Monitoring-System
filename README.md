@@ -1,4 +1,18 @@
 # ESP32-Based Smart Industrial Monitoring System
+## Project Screenshots
+
+### Normal Operating Condition
+![Normal Output](normal.png)
+
+### High Temperature Alert
+![High Temperature Alert](high temp.png)
+
+### Serial Monitor Output
+![Serial Monitor](serialmonitor.png)
+
+## Simulation Platform
+[View Wokwi Simulation](https://wokwi.com/projects/482303527000089601)
+
 
 ## Project Overview
 This project implements a smart industrial monitoring system using the ESP32 microcontroller. It monitors temperature and humidity using a DHT22 sensor and displays real-time readings on an OLED display.
